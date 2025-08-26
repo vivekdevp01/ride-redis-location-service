@@ -33,6 +33,7 @@ public class RedisLocationServiceImpl implements LocationService{
         return true;
     }
 
+//    make a recursion to find near by
     @Override
     public List<DriverLocationDto> getNearByDrivers(Double latitude, Double longitude) {
         GeoOperations<String,String> geoOps= stringRedisTemplate.opsForGeo();

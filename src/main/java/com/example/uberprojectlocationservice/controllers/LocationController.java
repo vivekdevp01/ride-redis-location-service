@@ -38,7 +38,7 @@ public class LocationController {
         }
 
     }
-    @GetMapping("/nearby/drivers")
+    @PostMapping("/nearby/drivers")
     public ResponseEntity<List<DriverLocationDto>> getNearbyDriverLocations(@RequestBody NearByDriverRequestDto  nearByDriverRequestDto) {
       try{
          List<DriverLocationDto> drivers=locationService.getNearByDrivers(nearByDriverRequestDto.getLatitude(),nearByDriverRequestDto.getLongitude());
